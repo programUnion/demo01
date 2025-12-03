@@ -1,0 +1,19 @@
+在layout中使用
+1.使用google字体
+ （1）import { ABeeZee } from "next/font/google"
+ （2）const aBeeZee = ABeeZee({
+         subsets: ["latin"],
+         weight: "400",
+      })
+ （3）<html lang="en" className={aBeeZee.className}>
+      <body>{children}</body>
+    </html>
+
+2.本地字体
+ （1）import localFont from 'next/font/local'
+ （2）const myFont = localFont({
+        src: './my-font.woff2',
+      })
+ （3）<html lang="en" className={myFont.className}>
+      <body>{children}</body>
+    </html>

@@ -1,0 +1,11 @@
+1.在定义 metadata 数据的时候添加上配置 icons
+.favicon 配置的是导航标题旁边的图标
+例如：
+export const metadata = {
+    icons:{
+        icon:'/icon.png'  //这个路径读取的是 public 下面的png文件
+    }
+}
+
+2.基于文件的处理方式
+直接在 /app/ 下面放一个icon 也能直接配置

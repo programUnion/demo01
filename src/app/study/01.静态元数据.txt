@@ -1,0 +1,9 @@
+1.静态元数据
+直接在每个页面目录中的  page.tsx  配置下面内容
+import { Metadata } from "next"
+/* 定义元数据：导航标签标题 */
+/* 也可以制定一些其他信息 */
+/* 这个是静态元数据 */
+export const metadata: Metadata = {
+  title: "Next.js",
+}
